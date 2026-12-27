@@ -1,8 +1,8 @@
 # Mojtaba Kamarlouei
 
-**CTO & Co-founder at [Builtrix](https://builtrix.tech) · PhD Researcher at CENTEC, Instituto Superior Técnico, University of Lisbon**
+**CTO & Co-founder at [Builtrix](https://builtrix.tech) · Researcher at CENTEC, Instituto Superior Técnico, University of Lisbon**
 
-I work where energy, data and engineering meet. At Builtrix, I lead technology and product for an asset intelligence platform that automates utility data collection and ESG reporting for property portfolios, including IRIS, our generative AI copilot. In research, I study the hydrodynamics and control of offshore wave energy converters.
+I work where energy, data and engineering meet. At Builtrix, I lead technology and product for an asset intelligence platform that automates utility data collection and ESG reporting for property portfolios, including IRIS, our generative AI copilot. I hold a PhD in Naval Architecture and Ocean Engineering, and my research covers the hydrodynamics and control of offshore wave energy converters.
 
 [ORCID](https://orcid.org/0000-0003-1460-3809) · [Google Scholar](https://scholar.google.com/citations?user=USJVoHsAAAAJ) · [LinkedIn](https://www.linkedin.com/in/mojtaba-kamarlouei) · [Builtrix](https://builtrix.tech)
 
@@ -19,7 +19,7 @@ I work where energy, data and engineering meet. At Builtrix, I lead technology a
 | Role | Organisation | Period |
 | :--- | :--- | :--- |
 | CTO & Co-founder | Builtrix, Lisbon | 2020 – present |
-| PhD Researcher | Centre for Marine Technology and Ocean Engineering (CENTEC), Instituto Superior Técnico | 2024 – present |
+| Researcher | Centre for Marine Technology and Ocean Engineering (CENTEC), Instituto Superior Técnico | 2024 – present |
 
 ## Education
 
