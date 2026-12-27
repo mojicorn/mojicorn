@@ -25,7 +25,7 @@ I work where energy, data and engineering meet. At Builtrix, I lead technology a
 
 | Programme | Institution | Period |
 | :--- | :--- | :--- |
-| PhD in Naval Architecture and Ocean Engineering | Instituto Superior Técnico, Lisbon | 2017 – 2024 |
+| PhD in Naval Architecture and Ocean Engineering (Pass with Distinction) | Instituto Superior Técnico, Lisbon | 2017 – 2024 |
 | MSc in Marine Technology and Ocean Engineering | Amirkabir University of Technology, Tehran | 2014 |
 
 ## Selected publications
